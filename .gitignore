@@ -1,0 +1,7 @@
+esp32/wifi_config.py
+src/mqtt_config.py
+.vscode/
+.venv/
+__pycache__/
+*.pyc
+sensor_history.csv
